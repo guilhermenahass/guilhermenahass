@@ -33,7 +33,7 @@ Uso a base de Engenharia de Produção em tudo que construo: entender o processo
 
 ### Como eu trabalho com IA
 
-- **Orquestração de agentes:** Claude Code com skills próprias, subagentes, MCP e hooks. Também uso ChatGPT e Gemini.
+- **Orquestração de agentes:** Claude Code com skills próprias, subagentes, MCP e hooks. Também uso Muse, ChatGPT e Gemini.
 - **Automação:** n8n integrado a CRM, e-mail, agenda e webhooks assinados.
 - **Vibe coding com método:** escrevo spec e plano antes do código, e o agente implementa com subagentes, testes e revisão até o deploy. Os repositórios públicos rodam testes automáticos no GitHub Actions a cada commit. Uso Claude Code, Cursor e VS Code.
 - **Conteúdo com IA:** Higgsfield e Google Flow para imagem e vídeo.
@@ -43,7 +43,7 @@ Uso a base de Engenharia de Produção em tudo que construo: entender o processo
 
 | Área | Ferramentas |
 |---|---|
-| **IA e agentes** | Claude Code (skills próprias, subagentes, MCP, hooks), Claude, ChatGPT, Gemini |
+| **IA e agentes** | Claude Code (skills próprias, subagentes, MCP, hooks), Claude, Muse, ChatGPT, Gemini |
 | **Imagem, vídeo e motion com IA** | Higgsfield, Google Flow |
 | **Automação** | n8n, webhooks, crons, Google Apps Script, Telegram Bot API |
 | **Desenvolvimento** | Cursor, VS Code, Git e GitHub, GitHub Actions (CI), Playwright |
