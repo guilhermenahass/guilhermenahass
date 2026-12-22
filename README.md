@@ -5,10 +5,10 @@ Estudante de **Engenharia de Produção na UFSCar** e **fundador da [GG Code](ht
 **Sou vibe coder:** construo produtos de ponta a ponta conversando com agentes de IA, do problema do cliente ao sistema no ar, com gente usando de verdade. Não é só prompt: tem spec, testes, revisão e deploy.
 
 - 📦 **Pesquisa Operacional (FAPESP):** otimização logística com meta-heurísticas em **C++**, testada em 700 instâncias de benchmark e apresentada no **ENEGEP 2026**
-- 🎟️ Sistema de venda de ingressos que vendeu **cerca de 680 ingressos** e deixou **~R$ 10 mil a mais** na conta do cliente, sem taxa de plataforma
-- 📊 Sistema de gestão (vendas, contratos, financeiro) **em produção** numa VPS própria, com automações n8n que poupam **~10 horas por semana**
+- 🎟️ Sistema de venda de ingressos que emitiu **703 ingressos** em espetáculos reais, sem taxa de plataforma
+- 📊 Sistema de gestão (vendas, contratos, financeiro) **em produção** numa VPS própria, com automações n8n que tiram tarefas repetitivas da rotina
 - 🤖 Assistente pessoal com voz, memória e Telegram, orquestrado com **Claude Code**
-- 🌐 6 sites no ar (advocacia, escola de música, médico, indústria, café especial), todos auditados com **SEO e GEO**
+- 🌐 Diversos sites de clientes no ar (advocacia, escola de música, médico, indústria, café especial), todos auditados com **SEO e GEO**
 
 ### Projetos em destaque
 
@@ -92,4 +92,4 @@ Atendo meus clientes do começo ao fim: prospecção, reunião, negociação, ve
 
 [LinkedIn](https://linkedin.com/in/guilhermenahass) · [greisnahass@gmail.com](mailto:greisnahass@gmail.com) · [ggc0de.com](https://ggc0de.com)
 
-<sub>🇬🇧 Production Engineering student (UFSCar, Brazil) and founder of GG Code. I build AI-assisted products end to end: a ticketing system that sold about 680 tickets, a small-business management system in production, a voice and memory personal agent on Claude Code, and FAPESP-funded optimization research in C++.</sub>
+<sub>🇬🇧 Production Engineering student (UFSCar, Brazil) and founder of GG Code. I build AI-assisted products end to end: a ticketing system that issued 703 tickets for real shows, a small-business management system in production, a voice and memory personal agent on Claude Code, and FAPESP-funded optimization research in C++.</sub>
