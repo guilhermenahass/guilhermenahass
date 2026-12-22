@@ -56,6 +56,7 @@ Uso a base de Engenharia de Produção em tudo que construo: entender o processo
 | **Engenharia de Produção** | Pesquisa operacional, meta-heurísticas, PCP, Lean, Six Sigma, logística, gestão de estoque, qualidade |
 
 ![Claude](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
+![Muse](https://img.shields.io/badge/Muse-005AFD)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?logo=openai&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
